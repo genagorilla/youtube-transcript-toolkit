@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific
+local.properties
+
+# Keys & signing
+*.jks
+*.keystore
+
+# Kotlin compiler internals
+.kotlin/
+
+# Diagnostic / debug artifacts (never commit these)
+*.result.txt
+Exception.txt
+cmdOut.txt
+build_log.txt
+
+# Reference source trees downloaded for investigation
+yt-dlp-master/
+
+# Claude Code — local AI assistant files (never commit)
+CLAUDE.md
+.claude/
